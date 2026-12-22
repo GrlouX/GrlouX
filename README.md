@@ -1,20 +1,31 @@
 [![pt-br](https://img.shields.io/badge/lang-pt--br-blue.svg)](https://github.com/GrlouX/GrlouX/blob/main/README.md)
 [![en](https://img.shields.io/badge/lang-en-green.svg)](https://github.com/GrlouX/GrlouX/blob/main/README.en.md)
 
-## Olá! 👋 Sejam bem vindas e bem vindos ao meu perfil!
+<div align="center">
 
-- 🔭 Atualmente estou trabalhando como auditor de controle externo. Meus principais interesses estão ligados ao uso da tecnologia para solução de problemas, análise de dados para tomada de decisão e aplicações de inteligência artificial. Possuo familiaridade com as linguagens R, Python e SQL.
-- 🌱 No momento estou aprendendo sobre Apache, MongoDB, Neo4j e DataOps. Também tenho estudado a respeito de Open Data, legislação sobre dados, ferramentas para análise de dados e machine learning, APIs web, ChatGPT, Looker Studio, além de recursos da plataforma Salesforce.
-- 👯 Estou em busca de projetos para colaborar em análise e visualização de dados relacionados ao setor público e aos universos geek e rock'n'roll.
-- 💬 Pergunte-me sobre técnicas matemáticas e estatísticas para solução de problemas.
-- 😄 Nas horas vagas, arrisco uns traços de desenhos, rabisco umas histórias de ficção e arranho algumas notas musicais. Também tenho um gosto surreal por cosplay e videogames retrô. 
+## Olá, eu sou o Graciliano Louredo
 
-### Habilidades
-<div id="code-stats">
-  <a href="https://github.com/grloux"></a>
-  <img height="180em", src="https://github-readme-stats.vercel.app/api?username=grloux&count_private=true&show_icons=true&theme=merko"/>
-  <img height="180em", src="https://github-readme-stats.vercel.app/api/top-langs/?username=grloux&langs_count=10&layout=compact&theme=merko"/>
-</div>  
+Matemático · Analista de Dados · Auditor de Controle Externo (TCU)
+
+Transformo dados abertos e problemas complexos em análises reprodutíveis, visualizações interativas e aplicações voltadas para transparência pública e tomada de decisão.
+
+</div>
+
+### Sobre mim
+
+Atuo como Auditor de Controle Externo no TCU (Brasília/DF), aplicando matemática, estatística e programação para gerar inteligência a partir de dados públicos.
+
+Trabalho principalmente com Python, R e SQL em rotinas de ETL, análise estatística, modelagem de dados e dashboards interativos.
+
+Exploro continuamente Dados Abertos, DataOps, bancos de dados em grafos (Neo4j), MongoDB, APIs web, Machine Learning e IA aplicada.
+
+Gosto de unir rigor analítico com temas criativos — de transparência governamental a cultura geek e rock'n'roll.
+
+### Vamos colaborar?
+
+Tenho interesse especial em colaborar em iniciativas de análise e visualização de dados abertos, projetos voltados ao setor público e transparência, além de experimentos criativos ligados a temas musicais ou culturais.
+
+Fique à vontade para explorar o meu portfólio, abrir uma issue ou entrar em contato.
 
 ### Contatos
 <div id="social-media">
