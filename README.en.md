@@ -1,19 +1,30 @@
 [![pt-br](https://img.shields.io/badge/lang-pt--br-blue.svg)](https://github.com/GrlouX/GrlouX/blob/main/README.md)
 
-## Hello! 👋 Welcome to my profile!
+<div align="center">
 
-- 🔭 I am currently working as external auditor. My main interests are the use of technology for problem solving, data analysis for decision making and artificial intelligence applications. I am familiar with R, Python and SQL languages.
-- 🌱 Now I am learning about Apache, MongoDB and Neo4j. I have also been studying about Open Data, data legislation, tools for data analysis and machine learning, web APIs, ChatGPT, Looker Studio and features of the Salesforce Platform.
-- 👯 I am looking for projects to collaborate on data analysis and visualization related to the geek universe.
-- 💬 Ask me about mathematical and statistical problem-solving techniques.
-- 😄 In my spare time, I dabble in drawings, doodle fictional stories and try out some rock'n'roll musical notes. I also have a surreal love for cosplay and retro games.
+## Hi, I'm Graciliano Louredo
 
-### Skills
-<div id="code-stats">
-  <a href="https://github.com/grloux"></a>
-  <img height="180em", src="https://github-readme-stats.vercel.app/api?username=grloux&count_private=true&show_icons=true&theme=merko"/>
-  <img height="180em", src="https://github-readme-stats.vercel.app/api/top-langs/?username=grloux&langs_count=10&layout=compact&theme=merko"/>
-</div>  
+Mathematician · Data Analyst · External Control Auditor (TCU)
+
+I turn open data and complex problems into reproducible analyses, interactive visualizations, and tools focused on public transparency and data-driven decision-making.
+
+</div>
+
+### About Me
+
+I work as an External Control Auditor at TCU (Federal Court of Accounts of Brazil, Brasília/DF), applying mathematics, statistics, and programming to extract insights from public-sector data.
+
+My core toolkit centers on Python, R and SQL for ETL pipelines, statistical analysis, data modeling and interactive dashboards.
+
+I continuously explore Open Data, DataOps, graph databases (Neo4j), MongoDB, web APIs, Machine Learning, and applied AI.
+
+I enjoy combining analytical rigor with creative themes — from civic transparency to geek culture and rock'n'roll.
+
+### Let's Collaborate
+
+I'm especially interested in collaborating on open-data analysis and visualization, public-sector transparency initiatives, and creative data projects intersecting music and culture.
+
+Feel free to explore my portfolio, open an issue, or connect.
 
 ### Contacts
 <div id="social-media">
